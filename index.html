@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>腰痛特化施術｜血流改善整体 MEGURU｜港区高輪</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #0f1f3d;
+      --primary-light: #1a3260;
+      --accent: #c9a96e;
+      --bg: #ffffff;
+      --bg-alt: #f7f5f2;
+      --bg-gray: #eeeae4;
+      --text: #1a1a2e;
+      --text-light: #5a5a72;
+      --text-muted: #9898b0;
+      --grad-hero: linear-gradient(150deg, #060e1e 0%, #0f1f3d 50%, #1a2e50 100%);
+      --grad-accent: linear-gradient(135deg, #c9a96e, #b8893e);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Noto Sans JP', sans-serif; font-weight: 400; color: var(--text); background: var(--bg); line-height: 1.75; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 80px; }
+    section { padding: 100px 0; position: relative; overflow: hidden; }
+
+    /* ── Labels & titles ── */
+    .sec-label {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 11px; font-weight: 700; letter-spacing: .35em; color: var(--accent);
+      text-transform: uppercase; margin-bottom: 14px;
+    }
+    .sec-label::before { content:''; display:block; width:28px; height:1px; background:var(--accent); }
+    .sec-title { font-size: clamp(28px,4vw,52px); font-weight:900; line-height:1.2; letter-spacing:-.02em; margin-bottom:14px; }
+    .sec-title.light { color:#fff; }
+    .sec-sub { font-size:clamp(14px,1.4vw,16px); color:var(--text-light); line-height:1.85; max-width:620px; }
+    .sec-sub.light { color:rgba(255,255,255,.7); }
+    .title-bar { display:block; width:44px; height:3px; background:var(--grad-accent); border-radius:2px; margin:18px 0 48px; }
+    .title-bar.center { margin-left:auto; margin-right:auto; }
+
+    /* ── Buttons ── */
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:18px 36px; border-radius:4px; font-family:'Noto Sans JP',sans-serif;
+      font-weight:700; font-size:15px; letter-spacing:.05em; cursor:pointer;
+      border:none; line-height:1;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .btn-gold { background:var(--grad-accent); color:#fff; box-shadow:0 4px 24px rgba(201,169,110,.35); }
+    .btn-gold:hover { transform:translateY(-3px); box-shadow:0 8px 36px rgba(201,169,110,.55); }
+    .btn-outline-w { background:transparent; color:#fff; border:1.5px solid rgba(255,255,255,.4); }
+    .btn-outline-w:hover { background:rgba(255,255,255,.08); transform:translateY(-3px); }
+
+    /* ── Decorative circles ── */
+    .deco { position:absolute; border-radius:50%; pointer-events:none; }
+
+    /* ══════════════════════════════
+       HEADER
+    ══════════════════════════════ */
+    .site-header {
+      position:fixed; top:0; left:0; right:0; z-index:100;
+      height:68px; display:flex; align-items:center; justify-content:space-between;
+      padding:0 80px;
+      background:rgba(6,14,30,.94); backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(201,169,110,.12);
+    }
+    .logo { display:flex; align-items:center; gap:12px; }
+    .logo-icon svg { display:block; }
+    .logo-name { font-size:20px; font-weight:900; color:#fff; letter-spacing:.18em; }
+    .logo-tagline { font-size:9px; color:var(--accent); letter-spacing:.12em; font-weight:700; margin-top:2px; }
+    .header-right { display:flex; align-items:center; gap:20px; }
+    .header-area { font-size:11px; color:rgba(255,255,255,.4); letter-spacing:.05em; }
+
+    /* ══════════════════════════════
+       HERO
+    ══════════════════════════════ */
+    .hero {
+      min-height:100vh; background:var(--grad-hero);
+      display:flex; align-items:center; padding-top:68px;
+    }
+    .hero-ring {
+      position:absolute; border-radius:50%;
+      border:1px solid rgba(201,169,110,.08); pointer-events:none;
+    }
+    .hero-glow {
+      position:absolute; border-radius:50%;
+      background:radial-gradient(circle, rgba(201,169,110,.18) 0%, transparent 65%);
+      pointer-events:none;
+    }
+    .hero-inner { position:relative; z-index:2; padding:80px 80px; width:100%; max-width:1280px; margin:0 auto; }
+    .hero-badge {
+      display:inline-flex; align-items:center; gap:8px;
+      background:rgba(201,169,110,.1); border:1px solid rgba(201,169,110,.28);
+      padding:8px 20px; border-radius:100px;
+      font-size:11px; font-weight:700; color:var(--accent); letter-spacing:.2em;
+      margin-bottom:32px;
+      animation: hfi .6s ease-out .1s both;
+    }
+    .hero-title {
+      font-size:clamp(48px,7.5vw,108px); font-weight:900;
+      line-height:1.08; letter-spacing:-.03em; color:#fff;
+      max-width:820px; text-wrap:balance;
+      margin-bottom:28px;
+      animation: hfi .7s ease-out .3s both;
+    }
+    .hero-title .hl { color:var(--accent); }
+    .hero-sub {
+      font-size:clamp(14px,1.4vw,17px); color:rgba(255,255,255,.7);
+      line-height:1.95; max-width:540px; margin-bottom:48px;
+      animation: hfi .7s ease-out .5s both;
+    }
+    .hero-ctas { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:64px; animation: hfi .7s ease-out .7s both; }
+    .hero-stats {
+      display:flex; gap:56px; flex-wrap:wrap;
+      padding-top:48px; border-top:1px solid rgba(255,255,255,.1);
+      animation: hfi .7s ease-out .9s both;
+    }
+    .hstat-num { font-size:clamp(26px,3vw,40px); font-weight:900; color:var(--accent); letter-spacing:-.02em; line-height:1; }
+    .hstat-lbl { font-size:11px; color:rgba(255,255,255,.45); margin-top:6px; letter-spacing:.04em; }
+
+    @keyframes hfi {
+      from { opacity:0; transform:translateY(22px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+
+    /* ══════════════════════════════
+       PAIN POINTS
+    ══════════════════════════════ */
+    .pain { background:var(--bg-alt); }
+    .pain::before {
+      content:''; position:absolute; inset:0;
+      background-image:radial-gradient(circle, rgba(15,31,61,.045) 1px, transparent 1px);
+      background-size:24px 24px; pointer-events:none;
+    }
+    .pain-head { text-align:center; margin-bottom:56px; }
+    .pain-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:40px; }
+    .pain-item {
+      background:#fff; border-radius:14px; padding:22px 24px;
+      display:flex; align-items:flex-start; gap:14px;
+      border:1px solid rgba(15,31,61,.06);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .pain-item:hover { transform:translateY(-4px); box-shadow:0 8px 28px rgba(15,31,61,.09); }
+    .pain-ico {
+      width:38px; height:38px; border-radius:9px; flex-shrink:0;
+      background:rgba(201,169,110,.1); color:var(--accent);
+      display:flex; align-items:center; justify-content:center;
+    }
+    .pain-txt { font-size:14px; font-weight:700; line-height:1.55; color:var(--text); }
+    .pain-close {
+      padding:24px 32px; border-radius:10px;
+      background:rgba(15,31,61,.05); border-left:4px solid var(--accent);
+      font-size:17px; font-weight:700; color:var(--primary); line-height:1.7;
+    }
+
+    /* ══════════════════════════════
+       COMPARISON
+    ══════════════════════════════ */
+    .comparison { background:var(--bg); }
+    .cmp-head { margin-bottom:56px; }
+    .cmp-wrap { overflow-x:auto; }
+    table.cmp {
+      width:100%; border-collapse:separate; border-spacing:0;
+      min-width:560px;
+    }
+    .cmp th { padding:20px 28px; font-size:13px; font-weight:900; letter-spacing:.05em; text-align:center; }
+    .cmp th:first-child { text-align:left; color:var(--text-muted); font-size:12px; }
+    .th-gen { background:#eeebe6; color:var(--text); border-radius:12px 12px 0 0; }
+    .th-meg {
+      background:var(--primary); color:var(--accent); border-radius:12px 12px 0 0;
+      position:relative;
+    }
+    .cmp td { padding:16px 28px; font-size:14px; border-bottom:1px solid rgba(15,31,61,.06); }
+    .cmp td:first-child { font-weight:700; }
+    .td-gen { text-align:center; background:#faf8f5; color:var(--text-light); }
+    .td-meg { text-align:center; background:rgba(15,31,61,.025); font-weight:700; color:var(--primary); }
+    .cmp tr:last-child .td-gen { border-radius:0 0 0 12px; }
+    .cmp tr:last-child .td-meg { border-radius:0 0 12px 0; }
+    .ico-ok { color:var(--accent); }
+    .ico-no { color:#ccc; }
+
+    /* ══════════════════════════════
+       FEATURES (dark)
+    ══════════════════════════════ */
+    .features { background:var(--primary); }
+    .feat-glow {
+      position:absolute; border-radius:50%;
+      background:radial-gradient(circle, rgba(201,169,110,.12) 0%, transparent 65%);
+      pointer-events:none;
+    }
+    .feat-head { text-align:center; margin-bottom:56px; position:relative; z-index:2; }
+    .feat-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; position:relative; z-index:2; }
+    .feat-card {
+      background:rgba(255,255,255,.04); border:1px solid rgba(201,169,110,.15);
+      border-radius:20px; padding:40px;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .feat-card:hover { transform:translateY(-6px); border-color:rgba(201,169,110,.4); }
+    .feat-num { font-size:11px; font-weight:700; color:var(--accent); letter-spacing:.3em; margin-bottom:14px; }
+    .feat-ico {
+      width:52px; height:52px; background:rgba(201,169,110,.1); border-radius:14px;
+      display:flex; align-items:center; justify-content:center; color:var(--accent); margin-bottom:18px;
+    }
+    .feat-ttl { font-size:19px; font-weight:900; color:#fff; margin-bottom:12px; line-height:1.4; }
+    .feat-body { font-size:14px; color:rgba(255,255,255,.62); line-height:1.95; }
+
+    /* ══════════════════════════════
+       STATS
+    ══════════════════════════════ */
+    .stats { background:var(--bg-alt); }
+    .stats::before {
+      content:''; position:absolute; inset:0;
+      background-image:radial-gradient(circle, rgba(201,169,110,.07) 1px, transparent 1px);
+      background-size:24px 24px; pointer-events:none;
+    }
+    .stats-head { text-align:center; margin-bottom:56px; }
+    .stats-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:32px; }
+    .stat-card {
+      background:#fff; border-radius:20px; padding:48px 32px;
+      text-align:center; border:1px solid rgba(15,31,61,.06);
+      position:relative; overflow:hidden;
+      transition: transform .2s ease;
+    }
+    .stat-card::after {
+      content:''; position:absolute; bottom:0; left:0; right:0;
+      height:4px; background:var(--grad-accent);
+    }
+    .stat-card:hover { transform:translateY(-4px); }
+    .stat-num { font-size:clamp(44px,5.5vw,72px); font-weight:900; color:var(--primary); letter-spacing:-.03em; line-height:1; }
+    .stat-num em { color:var(--accent); font-style:normal; }
+    .stat-lbl { font-size:13px; color:var(--text-muted); margin-top:10px; letter-spacing:.04em; }
+    .stat-note { font-size:11px; color:var(--text-muted); margin-top:4px; }
+    .stats-review {
+      display:flex; align-items:center; justify-content:center; gap:40px; flex-wrap:wrap;
+      padding:28px 40px; background:#fff; border-radius:14px;
+      border:1px solid rgba(15,31,61,.06);
+    }
+    .rev-num { font-size:44px; font-weight:900; color:var(--primary); letter-spacing:-.03em; }
+    .rev-stars { display:flex; gap:3px; color:var(--accent); margin-bottom:4px; font-size:18px; }
+    .rev-txt { font-size:12px; color:var(--text-muted); }
+
+    /* ══════════════════════════════
+       BEFORE/AFTER
+    ══════════════════════════════ */
+    .ba { background:var(--bg); }
+    .ba-head { margin-bottom:56px; }
+    .ba-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:28px; }
+    .ba-card {
+      border-radius:16px; overflow:hidden;
+      border:1px solid rgba(15,31,61,.08);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .ba-card:hover { transform:translateY(-6px); box-shadow:0 16px 48px rgba(15,31,61,.12); }
+    .ba-img { width:100%; height:300px; object-fit:cover; object-position:center; }
+    .ba-cap { padding:18px 22px; background:var(--primary); }
+    .ba-cap-tag { font-size:10px; font-weight:700; color:var(--accent); letter-spacing:.2em; margin-bottom:4px; }
+    .ba-cap-txt { font-size:13px; color:rgba(255,255,255,.85); font-weight:700; }
+    .ba-note {
+      margin-top:28px; padding:18px 28px;
+      background:rgba(201,169,110,.08); border-left:3px solid var(--accent);
+      border-radius:0 8px 8px 0; font-size:13px; color:var(--text-light);
+    }
+
+    /* ══════════════════════════════
+       TESTIMONIALS
+    ══════════════════════════════ */
+    .testi { background:var(--bg-gray); }
+    .testi::before {
+      content:''; position:absolute; inset:0;
+      background-image:radial-gradient(circle, rgba(15,31,61,.04) 1px, transparent 1px);
+      background-size:24px 24px; pointer-events:none;
+    }
+    .testi-head { text-align:center; margin-bottom:56px; }
+    .testi-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .testi-card {
+      background:#fff; border-radius:20px; padding:32px;
+      border:1px solid rgba(15,31,61,.06);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .testi-card:hover { transform:translateY(-6px); box-shadow:0 12px 40px rgba(15,31,61,.1); }
+    .testi-q { font-size:44px; color:var(--accent); opacity:.25; font-family:Georgia,serif; line-height:1; margin-bottom:-6px; }
+    .testi-stars { display:flex; gap:3px; color:var(--accent); font-size:13px; margin-bottom:14px; }
+    .testi-txt { font-size:14px; line-height:1.95; color:var(--text); margin-bottom:22px; }
+    .testi-author {
+      display:flex; align-items:center; gap:12px;
+      padding-top:18px; border-top:1px solid rgba(15,31,61,.06);
+    }
+    .testi-avatar { width:44px; height:44px; border-radius:50%; object-fit:cover; }
+    .testi-name { font-size:13px; font-weight:700; }
+    .testi-meta { font-size:12px; color:var(--text-muted); margin-top:2px; }
+    .testi-tag {
+      display:inline-block; background:rgba(201,169,110,.1); color:var(--accent);
+      font-size:10px; font-weight:700; padding:3px 10px; border-radius:100px;
+      margin-top:5px; letter-spacing:.05em;
+    }
+
+    /* ══════════════════════════════
+       DIRECTOR
+    ══════════════════════════════ */
+    .director { background:var(--bg); }
+    .dir-inner { display:grid; grid-template-columns:360px 1fr; gap:80px; align-items:center; }
+    .dir-photo-wrap { position:relative; }
+    .dir-photo { width:100%; border-radius:20px; aspect-ratio:3/4; object-fit:cover; object-position:top; }
+    .dir-deco {
+      position:absolute; bottom:-20px; right:-20px; width:80px; height:80px;
+      background:var(--grad-accent); border-radius:50%; opacity:.18;
+    }
+    .dir-en { font-size:11px; font-weight:700; color:var(--accent); letter-spacing:.3em; margin-bottom:8px; }
+    .dir-name { font-size:clamp(26px,3vw,40px); font-weight:900; color:var(--primary); letter-spacing:-.01em; margin-bottom:24px; }
+    .dir-body { font-size:15px; line-height:2.05; color:var(--text-light); margin-bottom:32px; }
+    .dir-body p+p { margin-top:16px; }
+    .dir-tags { display:flex; flex-wrap:wrap; gap:8px; }
+    .dir-tag {
+      background:rgba(15,31,61,.06); color:var(--primary);
+      font-size:12px; font-weight:700; padding:8px 16px; border-radius:100px; letter-spacing:.04em;
+    }
+
+    /* ══════════════════════════════
+       PROCESS
+    ══════════════════════════════ */
+    .process { background:var(--bg-alt); }
+    .proc-head { text-align:center; margin-bottom:64px; }
+    .proc-steps { display:grid; grid-template-columns:repeat(3,1fr); position:relative; }
+    .proc-steps::before {
+      content:''; position:absolute; top:40px; left:calc(100%/6); right:calc(100%/6);
+      height:2px; background:var(--grad-accent); z-index:0;
+    }
+    .proc-step { text-align:center; padding:0 32px; position:relative; z-index:1; }
+    .proc-num {
+      width:80px; height:80px; border-radius:50%; background:var(--primary);
+      color:var(--accent); font-size:22px; font-weight:900;
+      display:flex; align-items:center; justify-content:center;
+      margin:0 auto 24px; border:4px solid var(--bg-alt);
+      box-shadow:0 0 0 2px var(--accent);
+    }
+    .proc-ttl { font-size:17px; font-weight:900; color:var(--primary); margin-bottom:10px; }
+    .proc-time {
+      display:inline-block; background:rgba(201,169,110,.12); color:var(--accent);
+      font-size:11px; font-weight:700; padding:4px 12px; border-radius:100px;
+      margin-bottom:10px; letter-spacing:.05em;
+    }
+    .proc-txt { font-size:14px; color:var(--text-light); line-height:1.85; }
+
+    /* ══════════════════════════════
+       PRICING (dark)
+    ══════════════════════════════ */
+    .pricing { background:var(--primary); }
+    .price-head { text-align:center; margin-bottom:56px; position:relative; z-index:2; }
+    .price-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; position:relative; z-index:2; }
+    .price-card {
+      background:rgba(255,255,255,.04); border:1px solid rgba(201,169,110,.15);
+      border-radius:20px; padding:36px 28px;
+      transition: transform .2s ease;
+    }
+    .price-card:hover { transform:translateY(-4px); }
+    .price-card.featured {
+      background:rgba(201,169,110,.1); border-color:rgba(201,169,110,.5);
+      position:relative;
+    }
+    .price-card.featured::before {
+      content:'★ おすすめ'; position:absolute; top:-13px; left:50%; transform:translateX(-50%);
+      background:var(--grad-accent); color:#fff; font-size:10px; font-weight:700;
+      padding:4px 14px; border-radius:100px; white-space:nowrap; letter-spacing:.08em;
+    }
+    .price-plan { font-size:11px; font-weight:700; color:var(--accent); letter-spacing:.2em; margin-bottom:12px; }
+    .price-amt { font-size:clamp(32px,3vw,46px); font-weight:900; color:#fff; letter-spacing:-.02em; line-height:1; margin-bottom:4px; }
+    .price-amt span { font-size:15px; font-weight:400; }
+    .price-duration { font-size:13px; color:rgba(255,255,255,.45); margin-bottom:24px; }
+    .price-list { list-style:none; margin-bottom:28px; }
+    .price-list li {
+      display:flex; align-items:flex-start; gap:10px;
+      font-size:13px; color:rgba(255,255,255,.72);
+      padding:9px 0; border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .price-list li:last-child { border-bottom:none; }
+    .price-list li svg { color:var(--accent); flex-shrink:0; margin-top:1px; }
+    .price-note { text-align:center; margin-top:28px; font-size:12px; color:rgba(255,255,255,.35); position:relative; z-index:2; }
+
+    /* ══════════════════════════════
+       RISK
+    ══════════════════════════════ */
+    .risk { background:var(--bg-alt); }
+    .risk-inner { display:grid; grid-template-columns:1fr 440px; gap:80px; align-items:center; }
+    .risk-ttl { font-size:clamp(26px,3vw,42px); font-weight:900; color:var(--primary); line-height:1.3; margin-bottom:28px; letter-spacing:-.02em; }
+    .risk-list { list-style:none; margin-bottom:32px; }
+    .risk-item {
+      display:flex; align-items:flex-start; gap:12px;
+      padding:13px 0; border-bottom:1px solid rgba(15,31,61,.07);
+      font-size:15px; font-weight:700; color:var(--text);
+    }
+    .risk-item svg { color:#c0392b; flex-shrink:0; margin-top:1px; }
+    .risk-hook {
+      font-size:17px; font-weight:900; color:var(--primary);
+      padding:20px 24px; background:rgba(201,169,110,.1);
+      border-left:4px solid var(--accent); border-radius:0 8px 8px 0;
+    }
+    .risk-visual { background:var(--primary); border-radius:20px; padding:36px; }
+    .risk-vis-ttl { font-size:13px; font-weight:700; color:var(--accent); letter-spacing:.1em; margin-bottom:20px; }
+    .risk-cmp { display:flex; flex-direction:column; gap:12px; }
+    .risk-row {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:12px 16px; background:rgba(255,255,255,.05); border-radius:8px;
+      font-size:13px;
+    }
+    .risk-row.good { border-left:3px solid var(--accent); }
+    .risk-row.bad  { border-left:3px solid #555; }
+    .risk-now { color:rgba(255,255,255,.45); }
+    .risk-future { font-weight:700; }
+    .risk-future.ok { color:var(--accent); }
+    .risk-future.ng { color:#e07070; }
+
+    /* ══════════════════════════════
+       FINAL CTA
+    ══════════════════════════════ */
+    .final { background:var(--grad-hero); }
+    .final-inner { text-align:center; position:relative; z-index:2; }
+    .final-ttl { font-size:clamp(30px,5vw,64px); font-weight:900; color:#fff; letter-spacing:-.02em; line-height:1.2; margin-bottom:16px; }
+    .final-ttl em { color:var(--accent); font-style:normal; }
+    .final-sub { font-size:16px; color:rgba(255,255,255,.65); margin-bottom:48px; line-height:1.9; }
+    .final-ctas { display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin-bottom:72px; }
+
+    /* FAQ */
+    .faq-ttl { font-size:22px; font-weight:900; color:#fff; text-align:center; margin-bottom:32px; letter-spacing:.05em; }
+    .faq-list { max-width:700px; margin:0 auto; }
+    .faq-item { border-bottom:1px solid rgba(255,255,255,.1); }
+    .faq-item input { display:none; }
+    .faq-q {
+      width:100%; display:flex; justify-content:space-between; align-items:flex-start; gap:14px;
+      padding:22px 0; background:none; border:none; color:#fff;
+      font-size:15px; font-weight:700; font-family:'Noto Sans JP',sans-serif;
+      cursor:pointer; text-align:left;
+    }
+    .faq-qi { width:22px; height:22px; border-radius:50%; background:rgba(201,169,110,.2); color:var(--accent); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:900; flex-shrink:0; }
+    .faq-qt { flex:1; }
+    .faq-plus { font-size:20px; color:rgba(255,255,255,.4); flex-shrink:0; transition:transform .2s; line-height:1; }
+    .faq-item input:checked ~ label .faq-plus { transform:rotate(45deg); }
+    .faq-a { display:none; padding:0 0 22px 36px; font-size:14px; color:rgba(255,255,255,.62); line-height:1.9; }
+    .faq-item input:checked ~ .faq-a { display:block; }
+
+    /* ══════════════════════════════
+       FOOTER
+    ══════════════════════════════ */
+    .site-footer { background:#050c1a; padding:56px 80px 36px; }
+    .footer-inner { max-width:1280px; margin:0 auto; display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:40px; }
+    .footer-info { font-size:12px; color:rgba(255,255,255,.35); line-height:1.9; text-align:right; }
+    .footer-bottom { max-width:1280px; margin:0 auto; padding-top:20px; border-top:1px solid rgba(255,255,255,.06); text-align:center; font-size:11px; color:rgba(255,255,255,.2); }
+
+    /* ══════════════════════════════
+       RESPONSIVE 768px
+    ══════════════════════════════ */
+    @media (max-width:768px) {
+      .container { padding:0 20px; }
+      section { padding:64px 0; }
+      .site-header { padding:0 20px; height:60px; }
+      .header-area { display:none; }
+      .hero-inner { padding:40px 20px; }
+      .hero-stats { gap:24px; }
+      .sec-title { font-size:clamp(24px,7vw,36px) !important; }
+      .pain-grid { grid-template-columns:1fr !important; }
+      .feat-grid { grid-template-columns:1fr !important; }
+      .stats-grid { grid-template-columns:1fr !important; gap:16px; }
+      .ba-grid { grid-template-columns:1fr !important; }
+      .testi-grid { grid-template-columns:1fr !important; }
+      .dir-inner { grid-template-columns:1fr !important; gap:40px; }
+      .dir-photo { aspect-ratio:auto; height:280px; }
+      .proc-steps { grid-template-columns:1fr !important; gap:40px; }
+      .proc-steps::before { display:none; }
+      .price-cards { grid-template-columns:1fr !important; gap:16px; }
+      .risk-inner { grid-template-columns:1fr !important; gap:40px; }
+      .final-ctas { flex-direction:column; align-items:center; }
+      .btn { width:100%; min-height:52px; }
+      .footer-inner { flex-direction:column; gap:24px; }
+      .footer-info { text-align:left; }
+      .site-footer { padding:40px 20px 24px; }
+      .cmp th, .cmp td { padding:12px 14px; font-size:13px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header class="site-header">
+  <div class="logo">
+    <div class="logo-icon">
+      <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="19" cy="19" r="19" fill="#c9a96e"/>
+        <text x="19" y="26" text-anchor="middle" fill="#0f1f3d" font-size="19" font-weight="900" font-family="sans-serif">M</text>
+      </svg>
+    </div>
+    <div>
+      <div class="logo-name">MEGURU</div>
+      <div class="logo-tagline">血流改善整体｜港区高輪</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <span class="header-area">東京都港区高輪</span>
+    <a href="https://lin.ee/ycjexBW" class="btn btn-gold" style="padding:12px 24px;font-size:13px;">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>
+      LINEで予約
+    </a>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <!-- Decorative rings -->
+  <div class="hero-ring" style="width:600px;height:600px;top:-200px;right:-150px;"></div>
+  <div class="hero-ring" style="width:380px;height:380px;bottom:-100px;left:-100px;"></div>
+  <div class="hero-ring" style="width:200px;height:200px;top:30%;right:15%;opacity:.6;"></div>
+  <div class="hero-glow" style="width:500px;height:500px;top:-100px;right:-100px;"></div>
+  <div class="hero-glow" style="width:300px;height:300px;bottom:0;left:10%;opacity:.6;"></div>
+
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 256 256" fill="currentColor"><path d="M174,143.9a54.62,54.62,0,1,1-92-39.2L128,24l46,80.7A54.53,54.53,0,0,1,174,143.9Z"/></svg>
+      血流改善整体 MEGURU｜港区高輪
+    </div>
+
+    <h1 class="hero-title">
+      どこへ行っても<br><span class="hl">変わらなかった</span><br>腰に。
+    </h1>
+
+    <p class="hero-sub">
+      整骨院、マッサージ、筋膜リリース——それでも変わらないのは、アプローチが違うから。<br>
+      MEGURUは皮膚から毛細血管の血流を整える、港区高輪唯一の施術で、<strong style="color:#fff;">1回から実感できる変化</strong>をお届けします。
+    </p>
+
+    <div class="hero-ctas">
+      <a href="https://lin.ee/ycjexBW" class="btn btn-gold">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>
+        LINEで体験を予約する
+      </a>
+      <a href="#features" class="btn btn-outline-w">
+        詳しく見る
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <div class="hstat-num">20<span style="font-size:.5em;color:rgba(255,255,255,.5);">年</span></div>
+        <div class="hstat-lbl">施術歴</div>
+      </div>
+      <div>
+        <div class="hstat-num">108,000<span style="font-size:.4em;color:rgba(255,255,255,.5);">回以上</span></div>
+        <div class="hstat-lbl">累計施術回数</div>
+      </div>
+      <div>
+        <div class="hstat-num">98<span style="font-size:.5em;color:rgba(255,255,255,.5);">%</span></div>
+        <div class="hstat-lbl">改善実感率</div>
+      </div>
+      <div>
+        <div class="hstat-num">200<span style="font-size:.4em;color:rgba(255,255,255,.5);">件以上</span></div>
+        <div class="hstat-lbl">お客様の声</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PAIN POINTS ══ -->
+<section class="pain">
+  <div class="container">
+    <div class="pain-head">
+      <div class="sec-label">PAIN POINTS</div>
+      <h2 class="sec-title">こんな腰の悩み、<br>ひとつでも当てはまりますか？</h2>
+      <span class="title-bar center"></span>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">朝、起き上がるときに腰がズキッとする</div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">長時間のデスクワークで腰が重だるくなる</div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">整骨院やマッサージに通っても、その場しのぎで終わる</div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">「歳だから仕方ない」と半ば諦めかけている</div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">ぎっくり腰を繰り返してしまう</div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">腰だけでなく、股関節・膝も連動して痛い</div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">姿勢が悪くなり、歩き方が変わってきた気がする</div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">腰から足にかけてしびれや張りがある</div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg></div>
+        <div class="pain-txt">薬や湿布に頼らないと日常生活がつらい</div>
+      </div>
+    </div>
+    <div class="pain-close">
+      その腰痛の本当の原因は、筋肉でも骨でもなく、<strong>「血流の滞り」</strong>かもしれません。
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMPARISON ══ -->
+<section class="comparison">
+  <div class="container">
+    <div class="cmp-head">
+      <div class="sec-label">WHY MEGURU</div>
+      <h2 class="sec-title">マッサージや筋膜リリースで<br>変わらない理由</h2>
+      <span class="title-bar"></span>
+      <p class="sec-sub">一般的な整体は「筋肉・筋膜」にアプローチします。でも腰痛の多くは、毛細血管の血流が滞ることで皮膚が硬直し、筋肉が正常に動けなくなることが原因。表面をほぐしても、血流の根本が変わらなければ翌日には元に戻ってしまいます。</p>
+    </div>
+    <div class="cmp-wrap">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th></th>
+            <th class="th-gen">一般的な整体・マッサージ</th>
+            <th class="th-meg">MEGURU</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>アプローチ先</td>
+            <td class="td-gen">筋肉・筋膜</td>
+            <td class="td-meg">皮膚 → 毛細血管</td>
+          </tr>
+          <tr>
+            <td>即時変化</td>
+            <td class="td-gen"><span class="ico-no"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" style="display:inline;vertical-align:middle"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg></span> その場限りが多い</td>
+            <td class="td-meg"><span class="ico-ok"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" style="display:inline;vertical-align:middle"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span> 1回から実感できる</td>
+          </tr>
+          <tr>
+            <td>施術の痛さ</td>
+            <td class="td-gen">押す・揉む・強い刺激</td>
+            <td class="td-meg">押さない・揉まない、ポキポキしない</td>
+          </tr>
+          <tr>
+            <td>痛みへの対処</td>
+            <td class="td-gen">症状を和らげる</td>
+            <td class="td-meg">血流を整えて根本から</td>
+          </tr>
+          <tr>
+            <td>こんな方に</td>
+            <td class="td-gen">初めて試す方</td>
+            <td class="td-meg">「どこへ行っても変わらなかった」方</td>
+          </tr>
+          <tr>
+            <td>通院ペース</td>
+            <td class="td-gen">週1〜2回の継続が必要</td>
+            <td class="td-meg">状態に応じて自由なペース</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES ══ -->
+<section class="features" id="features">
+  <div class="feat-glow" style="width:600px;height:600px;top:-200px;right:-200px;"></div>
+  <div class="feat-glow" style="width:400px;height:400px;bottom:-100px;left:-100px;opacity:.7;"></div>
+  <div class="container">
+    <div class="feat-head">
+      <div class="sec-label" style="justify-content:center;">FEATURES</div>
+      <h2 class="sec-title light">他にない、4つの理由</h2>
+      <span class="title-bar center"></span>
+      <p class="sec-sub light" style="margin:0 auto;">MEGURUが「何をやっても変わらなかった方」に選ばれ続ける理由を、正直にお伝えします。</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card">
+        <div class="feat-num">FEATURE 01</div>
+        <div class="feat-ico">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 256 256" fill="currentColor"><path d="M174,143.9a54.62,54.62,0,1,1-92-39.2L128,24l46,80.7A54.53,54.53,0,0,1,174,143.9Z"/></svg>
+        </div>
+        <div class="feat-ttl">皮膚から毛細血管へ直接アプローチ</div>
+        <div class="feat-body">筋肉でも筋膜でもなく、皮膚に血流ローラーを転がすことで、毛細血管の滞りを直接改善します。「くすぐったい・痛い。」感覚は血流が滞っているサイン。施術を重ねるうちに感覚が変わり、体が変わっていきます。</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-num">FEATURE 02</div>
+        <div class="feat-ico">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 256 256" fill="currentColor"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-6.87,17.67,15.75,15.75,0,0,1-18.07.61L128,198.36,77.93,230a15.75,15.75,0,0,1-18.07-.61A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,27.09,97l58.56-5.08,22.8-56.16a15.8,15.8,0,0,1,29.1,0l22.8,56.16L219,97a16.46,16.46,0,0,1,15.31,17.86Z"/></svg>
+        </div>
+        <div class="feat-ttl">1回で実感できる即時変化</div>
+        <div class="feat-body">「施術後、身体がふわっと軽い」「おもりが外れたよう」「羽が生えたみたい」——お客様の声に共通するのは、1回目から体が変わるという実感です。施術歴20年・累計108,000回の経験が生む、確かな変化を体感してください。</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-num">FEATURE 03</div>
+        <div class="feat-ico">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></svg>
+        </div>
+        <div class="feat-ttl">イオンケアとの相乗効果</div>
+        <div class="feat-body">施術前にイオンケアで体を整えます。副交感神経を優位にし、血流の土台をつくることで、その後のローリング施術の効果を最大化。「終わった後、視界が明るくなる」「深く眠れる」という声も多数届いています。</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-num">FEATURE 04</div>
+        <div class="feat-ico">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>
+        </div>
+        <div class="feat-ttl">「何をやっても変わらなかった方」にこそ</div>
+        <div class="feat-body">整骨院・鍼灸・マッサージで変わらなかった方ほど、変化を感じていただいています。腰痛だけでなく、肩こり・股関節・めまい・むくみまで、血流が整うことで全身の状態が変わっていくのがMEGURUの特徴です。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ══ -->
+<section class="stats">
+  <div class="container">
+    <div class="stats-head">
+      <div class="sec-label">TRACK RECORD</div>
+      <h2 class="sec-title">20年・108,000回が<br>証明する、確かな変化</h2>
+      <span class="title-bar center"></span>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">20<em>年</em></div>
+        <div class="stat-lbl">施術歴</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">108,000<em>回+</em></div>
+        <div class="stat-lbl">累計施術回数</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">98<em>%</em></div>
+        <div class="stat-lbl">改善実感率</div>
+        <div class="stat-note">※一部改善（2〜3割の改善）含む</div>
+      </div>
+    </div>
+    <div class="stats-review">
+      <div>
+        <div class="rev-num">4.9</div>
+      </div>
+      <div>
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-txt">Googleマップ 37件・累計200件以上のお客様の声</div>
+      </div>
+      <img src="https://cdn.jsdelivr.net/npm/undraw-svg@1.0.0/svgs/growth-analytics.svg" width="120" alt="成長" style="opacity:.7;">
+    </div>
+  </div>
+</section>
+
+<!-- ══ BEFORE/AFTER ══ -->
+<section class="ba">
+  <div class="container">
+    <div class="ba-head">
+      <div class="sec-label">BEFORE &amp; AFTER</div>
+      <h2 class="sec-title">1回の施術で、<br>ここまで変わります</h2>
+      <span class="title-bar"></span>
+      <p class="sec-sub">下記はいずれも<strong>1回の施術前後</strong>の可動域の変化です。「本当に変わるのかな？」という不安が、確信に変わる瞬間をご覧ください。</p>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card">
+        <img src="./assets/ba-01.jpg" alt="腰の伸展可動域改善 before/after" class="ba-img">
+        <div class="ba-cap">
+          <div class="ba-cap-tag">BEFORE → AFTER</div>
+          <div class="ba-cap-txt">腰の後屈可動域が施術1回で大きく改善</div>
+        </div>
+      </div>
+      <div class="ba-card">
+        <img src="./assets/ba-02.jpg" alt="前屈可動域改善 before/after" class="ba-img">
+        <div class="ba-cap">
+          <div class="ba-cap-tag">BEFORE → AFTER</div>
+          <div class="ba-cap-txt">前屈時に届かなかった床へ、手がつくように</div>
+        </div>
+      </div>
+      <div class="ba-card">
+        <img src="./assets/ba-03.jpg" alt="腰痛・前屈改善 before/after" class="ba-img">
+        <div class="ba-cap">
+          <div class="ba-cap-tag">BEFORE → AFTER</div>
+          <div class="ba-cap-txt">股関節の可動域が広がり、前屈が深くなった</div>
+        </div>
+      </div>
+      <div class="ba-card">
+        <img src="./assets/ba-04.jpg" alt="側屈・腰痛改善 before/after" class="ba-img">
+        <div class="ba-cap">
+          <div class="ba-cap-tag">BEFORE → AFTER</div>
+          <div class="ba-cap-txt">側屈・回旋の制限が解放され全身が動きやすく</div>
+        </div>
+      </div>
+    </div>
+    <div class="ba-note">
+      ※個人差があります。すべての方に同様の効果を保証するものではありません。
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section class="testi">
+  <div class="container">
+    <div class="testi-head">
+      <div class="sec-label">VOICE</div>
+      <h2 class="sec-title">お客様の声</h2>
+      <span class="title-bar center"></span>
+      <p class="sec-sub" style="margin:0 auto;text-align:center;">Googleマップ・累計200件以上の声より一部をご紹介します。</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-q">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-txt">どこへ行ってもその場しのぎで、もう仕方ないと半ば諦めかけていた頃、こちらを見つけました。施術が終わって立ち上がった瞬間、思わず驚きました。身体がふわっと軽い。数えきれないほど整骨院や整体に通ってきましたが、たった一度でここまで身体が変わる体験は初めてです。もっと早く出会いたかったと心から思える治療院です。</p>
+        <div class="testi-author">
+          <img src="https://i.pravatar.cc/150?u=meguru01" alt="お客様" class="testi-avatar">
+          <div>
+            <div class="testi-name">T.K. 様</div>
+            <div class="testi-meta">40代・男性</div>
+            <div class="testi-tag">腰痛・肩こり</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-q">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-txt">行きは歩くのも辛いほどのぎっくり腰でしたが、施術後には痛みがわずかに残っている程度まで減り、普通に歩いて帰れました。その後1〜2日で何事もなかったかのようにスーッと痛みが消えました。産後ケアでも何度もお世話になっていますが、毎回驚くほどの変化があります。いつもありがとうございます。</p>
+        <div class="testi-author">
+          <img src="https://i.pravatar.cc/150?u=meguru02" alt="お客様" class="testi-avatar">
+          <div>
+            <div class="testi-name">M.S. 様</div>
+            <div class="testi-meta">30代・女性</div>
+            <div class="testi-tag">ぎっくり腰・産後ケア</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-q">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-txt">原因不明のめまいで権威ある病院に通っていましたがなかなか良くならず、NAORUを紹介いただき一度施術したらびっくりするくらい良くなりました。デスクワークで座っていることもできないほど痛かった背中も、通ってからいつの間にか良くなっていました。同じような施術をしてくれるところは全国でもなかなかないと思います。</p>
+        <div class="testi-author">
+          <img src="https://i.pravatar.cc/150?u=meguru03" alt="お客様" class="testi-avatar">
+          <div>
+            <div class="testi-name">H.Y. 様</div>
+            <div class="testi-meta">40代・男性</div>
+            <div class="testi-tag">慢性腰痛・めまい・デスクワーク</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DIRECTOR ══ -->
+<section class="director">
+  <div class="container">
+    <div class="dir-inner">
+      <div class="dir-photo-wrap">
+        <img src="./assets/director.jpg" alt="血流改善整体 MEGURU 代表 鈴木大介" class="dir-photo">
+        <div class="dir-deco"></div>
+      </div>
+      <div>
+        <div class="sec-label">DIRECTOR</div>
+        <div class="dir-en">DAISUKE SUZUKI</div>
+        <h2 class="dir-name">鈴木 大介</h2>
+        <div class="dir-body">
+          <p>血流改善整体 MEGURU 代表。施術歴20年、累計108,000回以上の施術経験を持ちます。</p>
+          <p>「血流が巡れば、体は自分で治ろうとする」——この考えに出会ったのは、師匠から受け継いだローリング療法との出会いがきっかけです。筋肉でも骨でもなく、皮膚から毛細血管へアプローチするこの施術で、「もう仕方ない」と諦めていた方が、1回目から体の変化を感じてくださっています。</p>
+          <p>港区・高輪で、血流から健康寿命を延ばすことが私の使命です。一人でも多くの方に、この変化を体感していただきたいと思っています。</p>
+        </div>
+        <div class="dir-tags">
+          <span class="dir-tag">施術歴20年</span>
+          <span class="dir-tag">ローリング療法</span>
+          <span class="dir-tag">血流改善専門</span>
+          <span class="dir-tag">イオンケア</span>
+          <span class="dir-tag">港区高輪</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section class="process">
+  <div class="container">
+    <div class="proc-head">
+      <div class="sec-label">FLOW</div>
+      <h2 class="sec-title">はじめての方も安心。<br>施術の流れ</h2>
+      <span class="title-bar center"></span>
+    </div>
+    <div class="proc-steps">
+      <div class="proc-step">
+        <div class="proc-num">01</div>
+        <div class="proc-ttl">LINEで予約</div>
+        <div class="proc-time">24時間受付</div>
+        <p class="proc-txt">来院日時をLINEで送るだけ。初回はお体の状態をヒアリングします。当日予約も空きがあれば対応します。</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">02</div>
+        <div class="proc-ttl">イオンケア</div>
+        <div class="proc-time">約20分</div>
+        <p class="proc-txt">イオンケアで体を整えます。副交感神経を優位にし、リラックスしながら血流の土台をつくります。</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">03</div>
+        <div class="proc-ttl">ローリング施術</div>
+        <div class="proc-time">約40分</div>
+        <p class="proc-txt">全身を血流ローラーでやさしく転がします。「くすぐったい」感覚が薄れるほど、血流が戻っているサインです。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING ══ -->
+<section class="pricing">
+  <div class="feat-glow" style="width:500px;height:500px;top:-100px;left:-100px;position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(201,169,110,.1) 0%,transparent 65%);pointer-events:none;"></div>
+  <div class="container">
+    <div class="price-head">
+      <div class="sec-label" style="justify-content:center;">PRICING</div>
+      <h2 class="sec-title light">料金・プラン</h2>
+      <span class="title-bar center"></span>
+    </div>
+    <div class="price-cards">
+      <div class="price-card featured">
+        <div class="price-plan">TRIAL PLAN</div>
+        <div class="price-amt">¥9,800<span>（税込）</span></div>
+        <div class="price-duration">ヒアリング含め 約60分</div>
+        <ul class="price-list">
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>体の状態ヒアリング（初回）</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>イオンケア（約20分）</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>ローリング施術（約30分）</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>施術後のアドバイス</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>LINEでご予約（当日OK）</li>
+        </ul>
+        <a href="https://lin.ee/ycjexBW" class="btn btn-gold" style="width:100%;justify-content:center;">体験を予約する</a>
+      </div>
+      <div class="price-card">
+        <div class="price-plan">STANDARD PLAN</div>
+        <div class="price-amt">¥14,800<span>（税込）</span></div>
+        <div class="price-duration">約60分</div>
+        <ul class="price-list">
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>イオンケア（約20分）</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>ローリング施術（約40分）</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>集中的に改善したい方向け</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>施術後のアドバイス</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>LINEでご予約</li>
+        </ul>
+        <a href="https://lin.ee/ycjexBW" class="btn btn-outline-w" style="width:100%;justify-content:center;">予約する</a>
+      </div>
+      <div class="price-card">
+        <div class="price-plan">MAINTENANCE</div>
+        <div class="price-amt">¥9,800<span>（税込）</span></div>
+        <div class="price-duration">約60分</div>
+        <ul class="price-list">
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>イオンケア（約20分）</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>ローリング施術（約40分）</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>定期メンテナンス向け</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>体の状態を維持したい方に</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>LINEでご予約</li>
+        </ul>
+        <a href="https://lin.ee/ycjexBW" class="btn btn-outline-w" style="width:100%;justify-content:center;">予約する</a>
+      </div>
+    </div>
+    <p class="price-note">回数券・継続プランについてはLINEでご相談ください</p>
+  </div>
+</section>
+
+<!-- ══ RISK ══ -->
+<section class="risk">
+  <div class="container">
+    <div class="risk-inner">
+      <div>
+        <div class="sec-label">IMPORTANT</div>
+        <h2 class="risk-ttl">腰痛を「仕方ない」と<br>放置するリスク</h2>
+        <ul class="risk-list">
+          <li class="risk-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg>
+            慢性化するほど、改善に時間がかかります
+          </li>
+          <li class="risk-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg>
+            腰→股関節→膝と、連鎖的に全身へ広がります
+          </li>
+          <li class="risk-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg>
+            デスクワークの集中力・生産性が落ちていきます
+          </li>
+          <li class="risk-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M236.8,188.09,149.35,36.22a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM120,104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,88a12,12,0,1,1,12-12A12,12,0,0,1,128,192Z"/></svg>
+            「歳のせい」と諦めるほど、健康寿命は縮みます
+          </li>
+        </ul>
+        <div class="risk-hook">今が一番若いタイミングです。</div>
+      </div>
+      <div class="risk-visual">
+        <div class="risk-vis-ttl">放置する vs. 今動く</div>
+        <div class="risk-cmp">
+          <div class="risk-row good">
+            <span class="risk-now">今、1回体験する</span>
+            <span class="risk-future ok">→ 体が軽くなる実感</span>
+          </div>
+          <div class="risk-row good">
+            <span class="risk-now">継続メンテナンス</span>
+            <span class="risk-future ok">→ 再発しにくい体へ</span>
+          </div>
+          <div class="risk-row bad">
+            <span class="risk-now">放置する</span>
+            <span class="risk-future ng">→ 慢性化・全身に波及</span>
+          </div>
+          <div class="risk-row bad">
+            <span class="risk-now">「様子を見る」</span>
+            <span class="risk-future ng">→ 改善に時間がかかる</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FINAL CTA ══ -->
+<section class="final">
+  <div class="hero-ring" style="width:500px;height:500px;top:-100px;right:-100px;"></div>
+  <div class="hero-glow" style="width:400px;height:400px;bottom:-100px;left:-50px;opacity:.7;"></div>
+  <div class="container">
+    <div class="final-inner">
+      <div class="sec-label" style="justify-content:center;">RESERVATION</div>
+      <h2 class="final-ttl">「まずは1回、<em>体感</em>してみてください。」</h2>
+      <p class="final-sub">「たった一度でここまで変わる体験は初めてです」という声を、<br>あなた自身で確かめてください。LINEで簡単に予約できます。</p>
+      <div class="final-ctas">
+        <a href="https://lin.ee/ycjexBW" class="btn btn-gold" style="padding:22px 48px;font-size:17px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg>
+          LINEで体験を予約する
+        </a>
+        <a href="https://lin.ee/ycjexBW" class="btn btn-outline-w" style="padding:22px 40px;font-size:15px;">
+          LINEで質問する
+        </a>
+      </div>
+
+      <!-- FAQ -->
+      <div class="faq">
+        <h3 class="faq-ttl">よくあるご質問</h3>
+        <div class="faq-list">
+          <div class="faq-item">
+            <input type="checkbox" id="faq1">
+            <label class="faq-q" for="faq1">
+              <span class="faq-qi">Q</span>
+              <span class="faq-qt">初回は何分かかりますか？</span>
+              <span class="faq-plus">+</span>
+            </label>
+            <div class="faq-a">ヒアリングを含め約60分を目安にお越しください。2回目以降はヒアリングがないため、施術のみとなります。</div>
+          </div>
+          <div class="faq-item">
+            <input type="checkbox" id="faq2">
+            <label class="faq-q" for="faq2">
+              <span class="faq-qi">Q</span>
+              <span class="faq-qt">施術は痛いですか？</span>
+              <span class="faq-plus">+</span>
+            </label>
+            <div class="faq-a">血流ローラーで転がすだけで、押す・揉む施術ではありません。ただし、血流が滞っている箇所は、軽く転がしただけでも痛みやくすぐったさを感じることがあります。その感覚が薄れていくほど、血流が戻っているサインです。</div>
+          </div>
+          <div class="faq-item">
+            <input type="checkbox" id="faq3">
+            <label class="faq-q" for="faq3">
+              <span class="faq-qi">Q</span>
+              <span class="faq-qt">何回通えばよくなりますか？</span>
+              <span class="faq-plus">+</span>
+            </label>
+            <div class="faq-a">多くの方が1回目から変化を実感されています。状態によって通院ペースは異なりますので、初回のヒアリングでご相談します。「来たいタイミングで来る」というペースを大切にしています。</div>
+          </div>
+          <div class="faq-item">
+            <input type="checkbox" id="faq4">
+            <label class="faq-q" for="faq4">
+              <span class="faq-qi">Q</span>
+              <span class="faq-qt">どんな症状に対応していますか？</span>
+              <span class="faq-plus">+</span>
+            </label>
+            <div class="faq-a">腰痛・肩こり・ぎっくり腰・股関節の硬さ・首こりなど、血流が関係する幅広い症状に対応しています。めまい・むくみ・冷え性・生理症状の改善を実感された方も多数いらっしゃいます。</div>
+          </div>
+          <div class="faq-item">
+            <input type="checkbox" id="faq5">
+            <label class="faq-q" for="faq5">
+              <span class="faq-qi">Q</span>
+              <span class="faq-qt">予約はどこからできますか？</span>
+              <span class="faq-plus">+</span>
+            </label>
+            <div class="faq-a">LINEのご友達追加でいつでも予約いただけます。当日予約も空きがあれば対応します。お気軽にご連絡ください。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="logo footer-logo">
+      <div class="logo-icon">
+        <svg width="36" height="36" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="19" cy="19" r="19" fill="#c9a96e"/>
+          <text x="19" y="26" text-anchor="middle" fill="#0f1f3d" font-size="19" font-weight="900" font-family="sans-serif">M</text>
+        </svg>
+      </div>
+      <div>
+        <div class="logo-name">MEGURU</div>
+        <div class="logo-tagline">血流改善整体｜港区高輪</div>
+      </div>
+    </div>
+    <div class="footer-info">
+      <div>血流改善整体 MEGURU</div>
+      <div>東京都港区高輪</div>
+      <div style="margin-top:8px;">
+        <a href="https://lin.ee/ycjexBW" style="color:var(--accent);font-weight:700;">LINEでご予約・お問い合わせ</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2025 血流改善整体 MEGURU All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
